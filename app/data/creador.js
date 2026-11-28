@@ -160,6 +160,18 @@ export const guias = [
     archivo: "/guias/wifi-intrusos.pdf",
     video: "",
   },
+  {
+    slug: "instagram-50k",
+    mascota: "/imagenes/automata/mascota-explica.webp",
+    titulo: "Tu perfil frente a +50.000 personas",
+    descripcion: "Encuentra un reel de más de un millón de vistas en tu nicho, deja que ChatGPT te desarme su estructura y úsala en tu propio tema, con los prompts exactos.",
+    categoria: "IA",
+    nivel: "Básico",
+    icono: "instagram",
+    tono: "#f472b6",
+    archivo: "/guias/instagram-50k.pdf",
+    video: "",
+  },
 ];
 
 // Busca una guía por su slug (lo usan las páginas de cada guía)
