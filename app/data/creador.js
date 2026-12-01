@@ -172,6 +172,18 @@ export const guias = [
     archivo: "/guias/instagram-50k.pdf",
     video: "",
   },
+  {
+    slug: "antirrobo",
+    mascota: "/imagenes/automata/mascota-senala.webp",
+    titulo: "Si te roban el celular, que no le sirva al ladrón",
+    descripcion: "Guarda tu IMEI con *#06#, activa lo que tu celular ya trae, deja lista la app antirrobo y sabe qué hacer, y en qué orden, si te lo roban.",
+    categoria: "Herramientas",
+    nivel: "Básico",
+    icono: "escudo",
+    tono: "#ef4444",
+    archivo: "/guias/antirrobo.pdf",
+    video: "",
+  },
 ];
 
 // Busca una guía por su slug (lo usan las páginas de cada guía)
